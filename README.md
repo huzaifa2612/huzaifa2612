@@ -119,6 +119,36 @@ Internships & fresher Software Engineering roles
 <tr>
 <td width="50%" valign="top" align="center">
 
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=huzaifa2612&repo=AI-Disaster-Evacuation-System&theme=nord&cache_seconds=1800&bg_color=0f172a&border_color=0ea5e9&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" width="100%"/>
+
+*An academic AI simulation project for evacuation route planning, shelter allocation, machine learning, and local RAG with a FastAPI dashboard.*
+
+![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=22d3ee)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0f172a?style=flat-square&color=0ea5e9)
+![RAG](https://img.shields.io/badge/RAG-0f172a?style=flat-square&color=0ea5e9)
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huzaifa2612/AI-Disaster-Evacuation-System)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=huzaifa2612&repo=student-management-api&theme=nord&cache_seconds=1800&bg_color=0f172a&border_color=0ea5e9&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" width="100%"/>
+
+*A FastAPI REST API for student record management with CRUD operations, Pydantic validation, configurable CORS, and interactive API documentation.*
+
+![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=22d3ee)
+![REST API](https://img.shields.io/badge/REST%20API-0f172a?style=flat-square&color=0ea5e9)
+![Pydantic](https://img.shields.io/badge/Pydantic-0f172a?style=flat-square&color=0ea5e9)
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huzaifa2612/student-management-api)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
 <img src="https://github-stats-extended.vercel.app/api/pin/?username=huzaifa2612&repo=Jarvis-AI-Voice-Assistant&theme=nord&cache_seconds=1800&bg_color=0f172a&border_color=0ea5e9&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" width="100%"/>
 
 *A Python-based AI voice assistant with speech recognition, text-to-speech, web automation, live news, music playback, and Gemini AI integration.*
